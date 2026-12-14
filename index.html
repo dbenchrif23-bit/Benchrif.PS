@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BENCHRIF Professional Services — KSA Luxury Tech Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#060a14',
+              900: '#0b1224',
+              800: '#131d38',
+              700: '#1e2c52'
+            },
+            gold: {
+              300: '#f3d078',
+              400: '#e5b84b',
+              500: '#c9972c'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .gold-gradient-bg {
+      background: linear-gradient(135deg, #f3d078 0%, #c9972c 100%);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #f3d078 0%, #c9972c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .glass-card {
+      background: rgba(11, 18, 36, 0.85);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(201, 151, 44, 0.22);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-navy-950 text-slate-100 font-sans">
+
+  <!-- Top Utility Banner -->
+  <div class="bg-navy-900 border-b border-gold-500/20 text-xs text-slate-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-gold-300 font-medium">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span id="banner-text">Express Insured Air Delivery Worldwide</span>
+        </span>
+        <span id="banner-vat-note" class="hidden md:inline text-slate-400">| All prices in SAR (incl. 15% VAT)</span>
+      </div>
+      <div class="flex items-center gap-3 sm:gap-4">
+        <button type="button" id="bps-open-track-btn" class="hover:text-gold-300 transition py-1">Track Order</button>
+        <button type="button" id="bps-open-legal-btn" class="hover:text-gold-300 transition py-1">FAQs &amp; Policies</button>
+        <button type="button" id="bps-open-manager-btn" class="px-2.5 py-1 rounded-lg bg-navy-800 border border-slate-700 hover:border-gold-500/50 text-slate-200 font-semibold">Manager Mode</button>
+        <button type="button" id="lang-toggle-btn" class="px-2.5 py-1 rounded-lg bg-navy-800 border border-gold-500/40 text-gold-300 font-semibold">العربية</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-navy-950/90 backdrop-blur-xl border-b border-gold-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl gold-gradient-bg flex items-center justify-center text-navy-950 font-extrabold text-xl">B</div>
+        <div>
+          <div class="text-sm sm:text-base font-extrabold tracking-wider text-white">BENCHRIF <span class="text-gold-400">PS</span></div>
+          <div id="brand-subtitle" class="text-[10px] sm:text-xs text-slate-400 tracking-widest uppercase">benchrif.ps • KSA Luxury Tech Store</div>
+        </div>
+      </a>
+
+      <div class="hidden lg:flex flex-1 max-w-md mx-4">
+        <input type="text" id="search-input" placeholder="Search MacBook, iPhone 16 Pro Max, RTX 5090..." class="w-full bg-navy-900 border border-navy-700 focus:border-gold-400 rounded-xl py-2.5 px-4 text-sm text-white placeholder-slate-400 focus:outline-none" />
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button type="button" id="bps-open-cart-btn" class="relative flex items-center gap-2 px-3.5 py-2.5 rounded-xl gold-gradient-bg text-navy-950 font-bold text-sm">
+          <span id="cart-btn-label" class="hidden sm:inline">Cart</span>
+          <span id="cart-badge" class="px-1.5 py-0.5 rounded-md bg-navy-950 text-gold-300 text-xs font-extrabold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative overflow-hidden border-b border-gold-500/15 bg-gradient-to-b from-navy-900 via-navy-950 to-navy-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div id="hero-pill" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800 border border-gold-500/30 text-gold-300 text-xs font-semibold">
+            <span>KSA Luxury Tech Concierge • SAR Billing</span>
+          </div>
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-white">
+            <span id="hero-title-1">Flagship Technology,</span>
+            <span id="hero-title-2" class="block gold-gradient-text">Engineered for Performance.</span>
+          </h1>
+          <p id="hero-subtitle" class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Curated enterprise workstations, flagship smartphones, and bespoke audio delivered directly to your door.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-2">
+            <button type="button" id="bps-scroll-catalog-btn" class="px-6 py-3.5 rounded-xl gold-gradient-bg text-navy-950 font-bold text-sm sm:text-base">Explore Flagship Catalog</button>
+            <a href="#faq-section" id="hero-faq-link" class="px-6 py-3.5 rounded-xl bg-navy-800 border border-gold-500/40 text-gold-300 font-semibold text-sm sm:text-base">Store Guarantees &amp; FAQs</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl space-y-4">
+            <span id="assurance-kicker" class="text-xs uppercase tracking-widest text-gold-400 font-bold">VIP Fulfillment</span>
+            <h2 id="assurance-title" class="text-xl font-bold text-white">BENCHRIF Executive Assurance</h2>
+            <div class="p-3.5 rounded-2xl bg-navy-950/70 border border-slate-800 text-sm">
+              <div id="assurance-1-title" class="font-semibold text-white">01 • 48–72h Insured Express Delivery</div>
+              <div id="assurance-1-desc" class="text-slate-400 text-xs mt-0.5">Door-to-door priority air courier with full tracking.</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-navy-950/70 border border-slate-800 text-sm">
+              <div id="assurance-2-title" class="font-semibold text-white">02 • 100% Authentic Factory-Sealed Hardware</div>
+              <div id="assurance-2-desc" class="text-slate-400 text-xs mt-0.5">Verifiable manufacturer serial numbers on every device.</div>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-navy-950/70 border border-slate-800 text-sm">
+              <div id="assurance-3-title" class="font-semibold text-white">03 • 24-Month International Hardware Warranty</div>
+              <div id="assurance-3-desc" class="text-slate-400 text-xs mt-0.5">Comprehensive hardware coverage with 14-day replacement protection.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <main id="catalog-section" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+      <div class="flex flex-wrap items-center gap-2" id="category-filter-bar">
+        <button type="button" data-cat="all" class="bps-cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gold-500 text-navy-950">All Flagships</button>
+        <button type="button" data-cat="computing" class="bps-cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-slate-300 border border-navy-700">Workstations &amp; Laptops</button>
+        <button type="button" data-cat="mobile" class="bps-cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-slate-300 border border-navy-700">Smartphones &amp; Tablets</button>
+        <button type="button" data-cat="audio" class="bps-cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-slate-300 border border-navy-700">Luxury Audio &amp; Wearables</button>
+      </div>
+      <select id="sort-select" class="bg-navy-900 border border-navy-700 text-slate-200 text-xs sm:text-sm rounded-xl px-3.5 py-2">
+        <option value="featured">Sort: Featured</option>
+        <option value="price-asc">Price: Low to High (SAR)</option>
+        <option value="price-desc">Price: High to Low (SAR)</option>
+      </select>
+    </div>
+
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+    <div id="faq-section" class="mt-20 pt-12 border-t border-gold-500/20">
+      <h2 id="faq-heading" class="text-2xl sm:text-3xl font-extrabold text-white mb-6">Frequently Asked Questions &amp; Store Policies</h2>
+      <div id="inline-faq-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-navy-900 border-t border-gold-500/20 mt-16 py-12 text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <div class="font-extrabold text-white text-sm mb-2">BENCHRIF PROFESSIONAL SERVICES</div>
+        <p>56 BD MOULAY YOUSSEF ETG 3 APT N 14, Casablanca, Morocco</p>
+        <p class="mt-1 text-gold-300">+212 696 311 341 • benchrif.ps@gmail.com</p>
+      </div>
+      <div>
+        <div class="font-bold text-white text-sm mb-2">Shipping &amp; Warranty</div>
+        <p>Insured Express Delivery • 24-Month Hardware Warranty • 14-Day Return Policy</p>
+      </div>
+      <div>
+        <div class="font-bold text-white text-sm mb-2">Storefront</div>
+        <p>All SAR totals include 15% VAT. © 2026 BENCHRIF Professional Services</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div id="cart-drawer-backdrop" class="hidden fixed inset-0 bg-black/70 z-50"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-navy-900 border-l border-gold-500/30 z-50 transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl">
+    <div class="p-5 border-b border-slate-800 flex items-center justify-between">
+      <h3 id="cart-drawer-title" class="text-lg font-extrabold text-white">Your Cart</h3>
+      <button type="button" id="bps-close-cart-btn" class="p-2 rounded-xl bg-navy-800 text-slate-300">✕</button>
+    </div>
+    <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+    <form id="checkout-order-form" class="p-5 border-t border-slate-800 bg-navy-950 space-y-3 text-xs">
+      <div class="space-y-1.5">
+        <div class="flex justify-between text-slate-400"><span id="cart-sub-label">Subtotal (Excl. VAT)</span><span id="cart-subtotal">0 SAR</span></div>
+        <div class="flex justify-between text-slate-400"><span id="cart-vat-label">VAT (15%)</span><span id="cart-vat">0 SAR</span></div>
+        <div class="flex justify-between text-base font-extrabold text-white pt-2 border-t border-slate-800"><span id="cart-tot-label">Total</span><span id="cart-total" class="text-gold-400">0 SAR</span></div>
+      </div>
+      <input id="buyer-name-input" type="text" required placeholder="Customer Name / الاسم الكامل" class="w-full bg-navy-900 border border-navy-700 rounded-xl px-3 py-2 text-white" />
+      <input id="buyer-city-input" type="text" required placeholder="Delivery City (e.g. Riyadh, Jeddah)" class="w-full bg-navy-900 border border-navy-700 rounded-xl px-3 py-2 text-white" />
+      <button type="submit" id="submit-order-btn" class="w-full py-3.5 rounded-xl gold-gradient-bg text-navy-950 font-extrabold text-sm">Record Order Inquiry</button>
+      <div id="checkout-feedback" class="hidden text-emerald-400 font-semibold"></div>
+    </form>
+  </aside>
+
+  <!-- Tracker Modal -->
+  <div id="track-modal" class="hidden fixed inset-0 z-50 bg-black/80 p-4 flex items-center justify-center">
+    <div class="max-w-md w-full bg-navy-900 border border-gold-500/30 rounded-3xl p-6 space-y-4">
+      <div class="flex justify-between items-center"><h3 class="text-base font-extrabold text-white">Track Shipment</h3><button type="button" id="bps-close-track-btn" class="text-slate-300">✕</button></div>
+      <p class="text-xs text-slate-400">Try sample code <span class="text-gold-300 font-semibold">BPS-KSA-1042</span> or any order reference created in this browser.</p>
+      <div class="flex gap-2">
+        <input id="track-input" type="text" placeholder="BPS-KSA-1042" class="flex-1 bg-navy-950 border border-navy-700 rounded-xl px-3 py-2 text-xs text-white" />
+        <button type="button" id="bps-check-track-btn" class="px-4 py-2 rounded-xl gold-gradient-bg text-navy-950 font-bold text-xs">Track</button>
+      </div>
+      <div id="track-result" class="hidden rounded-2xl bg-navy-950 border border-slate-800 p-3.5 text-xs text-slate-200 space-y-1"></div>
+    </div>
+  </div>
+
+  <!-- Legal / FAQs Modal -->
+  <div id="legal-modal" class="hidden fixed inset-0 z-50 bg-black/80 p-4 flex items-center justify-center">
+    <div class="max-w-2xl w-full bg-navy-900 border border-gold-500/30 rounded-3xl p-6 space-y-4">
+      <div class="flex justify-between items-center"><h3 class="text-base font-extrabold text-white">Policies &amp; Compliance</h3><button type="button" id="bps-close-legal-btn" class="text-slate-300">✕</button></div>
+      <div id="legal-modal-body" class="text-xs text-slate-300 space-y-2"></div>
+    </div>
+  </div>
+
+  <!-- Manager Mode Modal -->
+  <div id="manager-modal" class="hidden fixed inset-0 z-50 bg-black/80 p-4 overflow-y-auto flex items-start justify-center">
+    <div class="max-w-4xl w-full bg-navy-900 border border-gold-500/30 rounded-3xl p-6 my-8 space-y-6">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+        <div>
+          <h3 class="text-lg font-extrabold text-white">Manager Mode Console</h3>
+          <p class="text-xs text-slate-400">Changes save automatically to your browser's localStorage.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" id="bps-export-json-btn" class="px-3 py-1.5 rounded-xl bg-navy-800 border border-slate-700 text-xs text-gold-300 font-semibold">Export JSON</button>
+          <button type="button" id="bps-reset-data-btn" class="px-3 py-1.5 rounded-xl bg-navy-800 border border-rose-500/40 text-xs text-rose-300 font-semibold">Reset Defaults</button>
+          <button type="button" id="bps-close-manager-btn" class="px-3 py-1.5 rounded-xl bg-navy-800 text-xs text-slate-200">✕</button>
+        </div>
+      </div>
+
+      <form id="add-product-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 bg-navy-950 p-4 rounded-2xl border border-slate-800 text-xs">
+        <input id="new-prod-name-en" type="text" required placeholder="English Title" class="bg-navy-900 border border-navy-700 rounded-xl px-3 py-2 text-white" />
+        <input id="new-prod-name-ar" type="text" required placeholder="العنوان بالعربية" class="bg-navy-900 border border-navy-700 rounded-xl px-3 py-2 text-white" />
+        <select id="new-prod-cat" class="bg-navy-900 border border-navy-700 rounded-xl px-3 py-2 text-white">
+          <option value="computing">computing</option>
+          <option value="mobile">mobile</option>
+          <option value="audio">audio</option>
+        </select>
+        <input id="new-prod-price" type="number" min="1" required placeholder="Price (SAR)" class="bg-navy-900 border border-navy-700 rounded-xl px-3 py-2 text-white" />
+        <button type="submit" class="rounded-xl gold-gradient-bg text-navy-950 font-extrabold px-3 py-2">+ Add Product</button>
+      </form>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-gold-300">Catalog Items</h4>
+          <div id="manager-product-list" class="space-y-2 max-h-96 overflow-y-auto pr-1"></div>
+        </div>
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold text-gold-300">Recorded Order Inquiries</h4>
+          <div id="manager-order-list" class="space-y-2 max-h-96 overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function () {
+  var STORAGE_KEY_PRODUCTS = 'bps_ksa_products_v1';
+  var STORAGE_KEY_ORDERS = 'bps_ksa_orders_v1';
+
+  var DEFAULT_PRODUCTS = [
+    { id: 'bps-macbook-m4max', cat: 'computing', badgeEn: 'Executive Edition', badgeAr: 'إصدار الأعمال', nameEn: 'MacBook Pro 16" M4 Max (64GB / 2TB)', nameAr: 'ماك بوك برو 16 إنش M4 Max (64 جيجابايت / 2 تيرابايت)', specsEn: '16-Core CPU • 40-Core GPU • Space Black', specsAr: 'معالج 16 نواة • رسوميات 40 نواة • أسود فلكي', priceSar: 16499, rating: '5.0', inStock: true, active: true, featured: true, image: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80' },
+    { id: 'bps-iphone-16pm', cat: 'mobile', badgeEn: 'Official Unlocked', badgeAr: 'نسخة رسمية مفتوحة', nameEn: 'iPhone 16 Pro Max 1TB — Desert Titanium', nameAr: 'آيفون 16 برو ماكس 1 تيرابايت — تيتانيوم صحراوي', specsEn: '6.9" Super Retina XDR • A18 Pro • Dual eSIM', specsAr: 'شاشة 6.9 إنش • شريحة A18 Pro • شريحتين إلكترونيتين', priceSar: 7699, rating: '4.9', inStock: true, active: true, featured: true, image: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=800&q=80' },
+    { id: 'bps-rtx5090-rig', cat: 'computing', badgeEn: 'Bespoke AI Workstation', badgeAr: 'محطة عمل ذكاء اصطناعي', nameEn: 'BENCHRIF Titan RTX 5090 AI & Gaming Tower', nameAr: 'كمبيوتر BENCHRIF Titan RTX 5090 للألعاب والذكاء الاصطناعي', specsEn: 'NVIDIA RTX 5090 32GB • Ryzen 9 9950X3D • 128GB DDR5', specsAr: 'بطاقة RTX 5090 32GB • معالج Ryzen 9 • ذاكرة 128GB', priceSar: 22900, rating: '5.0', inStock: true, active: true, featured: true, image: 'https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80' },
+    { id: 'bps-s25-ultra', cat: 'mobile', badgeEn: 'Titanium Gold', badgeAr: 'تيتانيوم ذهبي', nameEn: 'Samsung Galaxy S25 Ultra 1TB Enterprise', nameAr: 'سامسونج جالكسي S25 ألترا 1 تيرابايت', specsEn: 'Snapdragon 8 Elite • Integrated S-Pen • 200MP', specsAr: 'معالج Snapdragon 8 Elite • قلم S-Pen مدمج', priceSar: 6499, rating: '4.9', inStock: true, active: true, featured: true, image: 'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=800&q=80' },
+    { id: 'bps-ipad-m4', cat: 'mobile', badgeEn: 'Ultra-Thin OLED', badgeAr: 'شاشة أوليد فائقة النحافة', nameEn: 'iPad Pro 13" M4 Cellular 2TB + Magic Keyboard', nameAr: 'آيباد برو 13 إنش M4 خلوي 2 تيرابايت + لوحة مفاتيح ماجيك', specsEn: 'Tandem OLED Nano-Texture • 5G Cellular', specsAr: 'شاشة OLED • اتصال 5G • شامل لوحة المفاتيح', priceSar: 10850, rating: '4.9', inStock: true, active: true, featured: false, image: 'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=80' },
+    { id: 'bps-beoplay-h100', cat: 'audio', badgeEn: 'Danish Luxury Audio', badgeAr: 'صوتيات فاخرة', nameEn: 'Bang & Olufsen Beoplay H100 — Hourglass Sand', nameAr: 'سماعات بانغ آند أولفسن Beoplay H100 الفاخرة', specsEn: 'Titanium Drivers • Adaptive ANC • Lambskin Leather', specsAr: 'مكبرات تيتانيوم • عزل ضوضاء متكيف • جلد طبيعي', priceSar: 6190, rating: '5.0', inStock: true, active: true, featured: false, image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80' },
+    { id: 'bps-watch-ultra2', cat: 'audio', badgeEn: 'Black Titanium', badgeAr: 'تيتانيوم أسود', nameEn: 'Apple Watch Ultra 2 Satin Black + Milanese Loop', nameAr: 'ساعة آبل ألترا 2 تيتانيوم أسود + سوار ميلانيز', specsEn: '49mm Aerospace Titanium • 3000-Nit Sapphire Display', specsAr: 'هيكل تيتانيوم 49 مم • شاشة ياقوتية', priceSar: 3799, rating: '4.8', inStock: true, active:
